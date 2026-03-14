@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# smart-circuit-diagram-analyzer
+Smart Circuit Diagram Analyzer – a React-based dashboard for uploading, zooming, and exploring electronic circuit diagrams with an interactive component viewer.
+>>>>>>> eaa145db4ca8eafac929d5ba897de48ddbc40e73
